@@ -7,6 +7,7 @@ MHR oder MyHomeRules ist ein Plugin, welche Spielern zwingt die Regeln und DSGVO
 
 # Future Feature
 * Momentan nichts
+* **Hast du eine Idee? Schreibst mir per Discord oder pn (GitHub oder Spigot)**
 
 # Mechaniken
 ## CommandTree
