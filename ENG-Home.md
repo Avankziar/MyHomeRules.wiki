@@ -7,6 +7,7 @@ MHR or MyHomeRules is a plugin that forces players to accept the server's rules 
 
 # Future Feature
 * Currently nothing
+* **Do you have an idea? Write me via Discord or pn (GitHub or Spigot)**
 
 # Mechanics
 ## CommandTree
