@@ -15,8 +15,12 @@ This command is an information command. It gives in in-game chat all the command
 
 | command | description |
 | ------------- | ------------- |
+|**/rule &lt;page&gt;**|Lists 10 server rules per page.|
 |**/rules**|Info command, for all kinds of server information.|
-|**/rules accept**|Accepts the rules. If already accepted, you can see when it was accepted.
-|**/rules info**|Shows all commands of the plugin.|
+|**/rules accept**|Accepts the rules. If already accepted, you can see when it was accepted.|
+|**/rules delete &lt;player name&gt;**|Tracks a player as "deleted".|
+|**/rules info**|Show all commands of the plugin.|
 |**/rules revoke**|Revokes the acceptance of the rules. After that you will be kicked.|
+|**/rules site &lt;page number&gt;**|Navigation command for multiple page view.|
+|**/rules todeletelist**|Show all players who have revoked the rules. So that you can delete them from the system.|
 |||
