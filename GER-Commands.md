@@ -15,8 +15,12 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 
 | Befehl  | Beschreibung |
 | ------------- | ------------- |
+|**/rule &lt;Seitenzahl&gt;**|Listet pro Seite 10 Serverregeln auf.|
 |**/rules**|Infobefehl, für allerlei Serverinformationen.|
 |**/rules accept**|Akzeptiert die Regeln. Falls schon akzeptiert, sieht man wann akzeptiert wurde.|
+|**/rules delete &lt;Spielernamen&gt;**|Trackt einen Spieler als "gelöscht".|
 |**/rules info**|Zeigt alle Befehle des Plugins an.|
 |**/rules revoke**|Widerruft die Akzeptierung der Regeln. Danach wird man gekickt.|
+|**/rules site &lt;Seitenzahl&gt;**|Navigationsbefehl für die Mehrfache Seitenansicht.|
+|**/rules todeletelist**|Zeigt alle Spieler, welche die Regeln wiederrufen haben. Damit man sie aus dem System löschen kann.|
 |||
